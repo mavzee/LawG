@@ -2,13 +2,18 @@ import adminSpecialistImage from '../assets/qads.png'
 import adminSpecialistImage1 from '../assets/jof.png'
 import adminSpecialistImage2 from '../assets/rai.png'
 import adminSpecialistImage3 from '../assets/james.png'
-import adminSpecialistImage4 from '../assets/mj.png'
 import adminSpecialistImage5 from '../assets/nouf.png'
-import adminSpecialistImage6 from '../assets/sha.png'
 import adminSpecialistImage7 from '../assets/cris.png'
 import adminSpecialistImage8 from '../assets/xhe.png'
 import supervisorImage from '../assets/cat.jpg'
 import supportLeadImage from '../assets/ivan.png'
+import adminSpecialistImage9 from '../assets/rus.png'
+import adminSpecialistImage10 from '../assets/rhod.png'
+import adminSpecialistImage14 from '../assets/irish.png'
+import adminSpecialistImage11 from '../assets/angel.png'
+import adminSpecialistImage12 from '../assets/anja.png'
+import adminSpecialistImage13 from '../assets/yousef.png'
+import adminSpecialistImage15 from '../assets/cha.png'
 import './member.css'
 
 const staffMembers = [
@@ -48,22 +53,11 @@ const staffMembers = [
     image: adminSpecialistImage3,
     bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
   },
-  {
-    name: 'Maria Jerika K.',
-    role: 'Admin Specialist',
-    image: adminSpecialistImage4,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
-  },
+   
   {
     name: 'Nouf Hassan',
     role: 'Admin Specialist',
     image: adminSpecialistImage5,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
-  },
-  {
-    name: 'Shahida Sangcopan',
-    role: 'Admin Specialist',
-    image: adminSpecialistImage6,
     bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
   },
   {
@@ -78,6 +72,51 @@ const staffMembers = [
     image: adminSpecialistImage8,
     bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
   },
+  {
+    name: 'Russelle Gamana',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage9,
+    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+  },
+  {
+    name: 'Rhodmin Lou Berioso',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage10,
+    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+  },
+  {
+    name: 'Angel Dela Peña',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage11,
+    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+  },
+  {
+    name: 'Angelina Jade Beralde',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage12,
+    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+  },
+  {
+    name: 'Yousef Manzur',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage13,
+    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+  },
+  {
+    name: 'Irish Kyle Ronda',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage14,
+    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+  },
+  {
+    name: 'Charls Mangubat',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage15,
+    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+  },
+  
+  
+  
 ]
 
 export default function MemberSection() {

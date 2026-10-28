@@ -2,6 +2,8 @@ import firefighterImage from '../assets/fire.png'
 import logoIcon from '../assets/icon.png'
 import pfasImage from '../assets/epa.png'
 import webChemImage from '../assets/kits.png'
+import afff from '../assets/afff.png'
+import pacer from '../assets/pacer.png'
 import './website.css'
 
 const websites = [
@@ -31,6 +33,24 @@ const websites = [
     href: 'https://pfas-lawg.web.app/',
     accent: 'advocacy',
     image: webChemImage,
+  },
+  {
+    number: '04',
+    title: 'AFFF Filing',
+    description:
+      'Streamlines AFFF claim filing by organizing required documents, tracking submissions, and ensuring accurate and efficient processing.',
+    href: 'https://portal.pfaswatersettlement.com/login/',
+    accent: 'advocacy',
+    image: afff,
+  },
+  {
+    number: '05',
+    title: 'PACER Filing',
+    description:
+      'Streamlines PACER filing by managing court documents, tracking case submissions, and ensuring accurate and timely filing through the federal court system.',
+    href: 'https://pacer.login.uscourts.gov/csologin/login.jsf',
+    accent: 'advocacy',
+    image: pacer,
   },
 ]
 

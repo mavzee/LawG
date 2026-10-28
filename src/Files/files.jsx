@@ -16,6 +16,15 @@ const fileGroups = [
     ],
   },
   {
+    code: 'SMA School District',
+    title: 'SMA Sheets',
+    sheets: [
+      { title: 'LEADS FOR SCHOOL DISTRICT-SMA (OUTREACH)', href: 'https://docs.google.com/spreadsheets/d/1_XM46u-_D28zA9KgYhjXJz5S9iozvHYWXlB_16rq_HM/edit?usp=sharing' },
+      { title: 'New Leads', href: 'https://docs.google.com/spreadsheets/d/19p57NPOUf9DL3H5OlyTt6hCdgZuWWqOgFa9repvqnHc/edit?usp=sharing' },
+      
+    ],
+  },
+  {
     code: 'PFAS',
     title: 'PFAS Sheets',
     sheets: [
@@ -27,13 +36,14 @@ const fileGroups = [
     ],
   },
   {
-    code: 'FFF',
+    code: 'Turnout Gears',
     title: 'FireFighter Sheets',
     sheets: [
       { title: 'Target List of Fire Departments, rev 6-11-2026', href: 'https://docs.google.com/spreadsheets/d/17COLxq0RwxXNBG05iiarvwSc4NGL832vKK1R_9j5rUM/edit?gid=747409949#gid=747409949' },
       { title: 'Fire Fighter', href: 'https://docs.google.com/spreadsheets/d/1LqNr4D89JAE60W9T6JPHIRfp-vj7yWMxREUq0WOeSOM/edit?gid=0#gid=0' },
       { title: 'Firefighter Turnout Gear ', href: 'https://docs.google.com/spreadsheets/d/1IKfOMA3qA9dsppin3vRAXMR6jYwtoxhfLRjoWbByDCc/edit?gid=0#gid=0' },
-       
+      { title: ' TOG Campaign Final List ', href: 'https://docs.google.com/spreadsheets/d/1IKfOMA3qA9dsppin3vRAXMR6jYwtoxhfLRjoWbByDCc/edit?gid=0#gid=0' },
+
     ],
   },
 ]
@@ -50,7 +60,7 @@ export default function FilesSection() {
 
           <h2>
             File Access for
-            <span> SMA, PFAS, and FireFighter</span>
+            <span> SMA Individual,SMA School District PFAS, and Turnout Gears</span>
           </h2>
 
           <p className="files-intro">
