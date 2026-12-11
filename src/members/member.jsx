@@ -9,11 +9,17 @@ import supervisorImage from '../assets/cat.jpg'
 import supportLeadImage from '../assets/ivan.png'
 import adminSpecialistImage9 from '../assets/rus.png'
 import adminSpecialistImage10 from '../assets/rhod.png'
-import adminSpecialistImage14 from '../assets/irish.png'
+import adminSpecialistImage14 from '../assets/von.png'
 import adminSpecialistImage11 from '../assets/angel.png'
 import adminSpecialistImage12 from '../assets/anja.png'
 import adminSpecialistImage13 from '../assets/yousef.png'
 import adminSpecialistImage15 from '../assets/cha.png'
+import adminSpecialistImage16 from '../assets/rose.jpg'
+import adminSpecialistImage17 from '../assets/jay.jpg'
+import adminSpecialistImage18 from '../assets/ky.png'
+import adminSpecialistImage19 from '../assets/kim.jpg'
+import adminSpecialistImage20 from '../assets/nic.jpg'
+import adminSpecialistImage21 from '../assets/karylle.png'
 import './member.css'
 
 const staffMembers = [
@@ -21,102 +27,128 @@ const staffMembers = [
     name: 'Catrizia Patrimonio',
     role: 'Supervisor',
     image: supervisorImage,
-    bio: 'Oversees daily team operations, coaching, and quality control across active case support workstreams.',
+    bio: 'Leads and oversees daily team operations, ensuring high standards of performance, accuracy, and efficiency while fostering collaboration, professional development, and operational excellence.',
   },
   {
     name: 'Ivan Guerrero',
     role: 'IT Specialist',
     image: supportLeadImage,
-    bio: 'Manages the law firms technology infrastructure, cybersecurity, and internal systems while developing web applications and automation tools that improve efficiency, security, and day-to-day operations.',
+    bio: 'Manages the law firm’s technology infrastructure, cybersecurity, and internal systems. Develops web applications, digital solutions, and automation tools to enhance operational efficiency, data security, and business productivity.',
   },
   {
     name: 'Qadeer Tulawie',
     role: 'Admin Specialist',
     image: adminSpecialistImage,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Provides administrative and operational support through accurate documentation, organized record management, and efficient coordination of case-related activities.',
   },
   {
     name: 'Joffrey Esperancilla',
-    role: 'Admin Specialist1',
+    role: 'Admin Specialist',
     image: adminSpecialistImage1,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Supports daily administrative operations by maintaining organized records, coordinating documentation, and ensuring the timely completion of case support tasks.',
   },
   {
     name: 'Raiza Aming',
     role: 'Admin Specialist',
     image: adminSpecialistImage2,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Contributes to efficient case administration through careful document management, accurate data handling, and reliable support for daily operational requirements.',
   },
   {
     name: 'James Santos',
     role: 'Admin Specialist',
     image: adminSpecialistImage3,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Assists with administrative processes, case documentation, and operational coordination, ensuring accuracy, consistency, and efficiency across assigned responsibilities.',
   },
-   
   {
     name: 'Nouf Hassan',
     role: 'Admin Specialist',
     image: adminSpecialistImage5,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Supports case-related administrative activities through organized documentation, effective coordination, and attention to detail in maintaining operational workflows.',
   },
   {
     name: 'Cris Ann Aguirre',
     role: 'Admin Specialist',
     image: adminSpecialistImage7,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Provides dependable administrative assistance by maintaining accurate records, organizing case documents, and supporting the efficient execution of daily operations.',
   },
   {
     name: 'Xhean Macrohon',
     role: 'Admin Specialist',
     image: adminSpecialistImage8,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
-  },
-  {
-    name: 'Russelle Gamana',
-    role: 'Admin Specialist',
-    image: adminSpecialistImage9,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Assists with administrative coordination, document processing, and case support activities while maintaining accuracy and professionalism in daily responsibilities.',
   },
   {
     name: 'Rhodmin Lou Berioso',
     role: 'Admin Specialist',
     image: adminSpecialistImage10,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Contributes to streamlined administrative operations through effective record management, organized documentation, and consistent support for case-related workflows.',
   },
   {
     name: 'Angel Dela Peña',
     role: 'Admin Specialist',
     image: adminSpecialistImage11,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Supports administrative and case management processes by ensuring documents are properly organized, information is accurately maintained, and assigned tasks are completed efficiently.',
   },
   {
     name: 'Angelina Jade Beralde',
     role: 'Admin Specialist',
     image: adminSpecialistImage12,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Provides organized and detail-oriented administrative support, assisting with documentation, record maintenance, and the coordination of daily case support activities.',
   },
   {
     name: 'Yousef Manzur',
     role: 'Admin Specialist',
     image: adminSpecialistImage13,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Assists in maintaining efficient administrative workflows through accurate information management, document coordination, and dependable operational support.',
   },
   {
-    name: 'Irish Kyle Ronda',
+    name: 'Rashdi Von Hassan',
     role: 'Admin Specialist',
     image: adminSpecialistImage14,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Supports daily operations by coordinating administrative tasks, maintaining organized case records, and contributing to the accurate and timely processing of documentation.',
   },
   {
     name: 'Charls Mangubat',
     role: 'Admin Specialist',
     image: adminSpecialistImage15,
-    bio: 'Handles intake coordination, document flow, scheduling, and the details that keep internal processes moving smoothly.',
+    bio: 'Provides administrative and operational assistance through efficient document handling, accurate recordkeeping, and consistent support for case-related processes.',
   },
-  
-  
-  
+  {
+    name: 'Nielrose Banua',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage16,
+    bio: 'Contributes to effective administrative operations by maintaining organized documentation, supporting case workflows, and ensuring accuracy in assigned responsibilities.',
+  },
+  {
+    name: 'Rowel Sanson J.R',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage17,
+    bio: 'Assists with daily administrative functions, document organization, and case support activities, contributing to efficient and well-coordinated operations.',
+  },
+  {
+    name: 'Kylene Salazar',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage18,
+    bio: 'Provides reliable administrative support through careful documentation, accurate information management, and efficient coordination of assigned operational tasks.',
+  },
+  {
+    name: 'Kim Las Marias',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage19,
+    bio: 'Supports administrative workflows by organizing case-related documents, maintaining accurate records, and assisting with the timely completion of operational requirements.',
+  },
+  {
+    name: 'Lain Nicole Gaspar',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage20,
+    bio: 'Contributes to smooth daily operations through organized recordkeeping, detail-oriented document management, and dependable administrative and case support.',
+  },
+  {
+    name: 'Karylle Kate Mondejar',
+    role: 'Admin Specialist',
+    image: adminSpecialistImage21,
+    bio: 'Provides professional administrative support through efficient document management, accurate recordkeeping, and effective case coordination. Contributes to the smooth operation of the law firm by maintaining organized workflows and ensuring the timely completion of administrative tasks.',
+  },
 ]
 
 export default function MemberSection() {
@@ -133,8 +165,6 @@ export default function MemberSection() {
             Meet the Team
             <span> Supporting Daily Operations</span>
           </h2>
-
-           
         </div>
 
         <div className="member-grid">

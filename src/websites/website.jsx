@@ -4,6 +4,8 @@ import pfasImage from '../assets/epa.png'
 import webChemImage from '../assets/kits.png'
 import afff from '../assets/afff.png'
 import pacer from '../assets/pacer.png'
+import pacertracker from '../assets/pacer_tracker.png'
+
 import './website.css'
 
 const websites = [
@@ -51,6 +53,15 @@ const websites = [
     href: 'https://pacer.login.uscourts.gov/csologin/login.jsf',
     accent: 'advocacy',
     image: pacer,
+  },
+  {
+    number: '06',
+    title: 'PACER Tracker',
+    description:
+      'Tracks and manages PACER filings, providing real-time updates on case statuses and submission progress.',
+    href: 'https://pacer.login.uscourts.gov/csologin/login.jsf',
+    accent: 'advocacy',
+    image: pacertracker,
   },
 ]
 
