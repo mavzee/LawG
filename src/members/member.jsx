@@ -22,7 +22,9 @@ import adminSpecialistImage20 from '../assets/nicole.png'
 import adminSpecialistImage21 from '../assets/karylle.png'
 import adminSpecialistImage22 from '../assets/jam.png'
 import adminSpecialistImage23 from '../assets/khadeeja.jpg'
+import adminSpecialistImage24 from '../assets/aisha.png'
 import './member.css'
+
 
 const staffMembers = [
   {
@@ -163,6 +165,13 @@ const staffMembers = [
   image: adminSpecialistImage23,
   bio: 'Supports the firms daily operations through effective administrative coordination, document preparation, and case management assistance. Demonstrates professionalism, attention to detail, and organizational skills in maintaining accurate records and ensuring efficient workflows.',
 },
+{
+  name:'Aisha Alpasain',
+  role:'Admin Specialist',
+  image:adminSpecialistImage24,
+  bio:'Provides dedicated administrative support through meticulous document management, accurate recordkeeping, and efficient case coordination. Committed to maintaining organized workflows and ensuring the timely completion of administrative tasks.',
+
+}
 ]
 
 export default function MemberSection() {
