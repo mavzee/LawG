@@ -20,6 +20,8 @@ import adminSpecialistImage18 from '../assets/ky.png'
 import adminSpecialistImage19 from '../assets/kim.jpg'
 import adminSpecialistImage20 from '../assets/nic.jpg'
 import adminSpecialistImage21 from '../assets/karylle.png'
+import adminSpecialistImage22 from '../assets/jam.png'
+import adminSpecialistImage23 from '../assets/khadeeja.jpg'
 import './member.css'
 
 const staffMembers = [
@@ -149,6 +151,18 @@ const staffMembers = [
     image: adminSpecialistImage21,
     bio: 'Provides professional administrative support through efficient document management, accurate recordkeeping, and effective case coordination. Contributes to the smooth operation of the law firm by maintaining organized workflows and ensuring the timely completion of administrative tasks.',
   },
+  {
+  name: 'Jameel Awad',
+  role: 'IT Specialist',
+  image: adminSpecialistImage22,
+  bio: 'Provides technical support and maintains the firms IT infrastructure to ensure reliable and efficient daily operations. Assists with system troubleshooting, software management, and technology solutions that enhance productivity and support the firm’s operational needs.',
+},
+{
+  name: 'Khadeeja Susulan',
+  role: 'Admin Specialist',
+  image: adminSpecialistImage23,
+  bio: 'Supports the firms daily operations through effective administrative coordination, document preparation, and case management assistance. Demonstrates professionalism, attention to detail, and organizational skills in maintaining accurate records and ensuring efficient workflows.',
+},
 ]
 
 export default function MemberSection() {
