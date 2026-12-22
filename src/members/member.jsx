@@ -23,6 +23,8 @@ import adminSpecialistImage21 from '../assets/karylle.png'
 import adminSpecialistImage22 from '../assets/jam.png'
 import adminSpecialistImage23 from '../assets/khadeeja.jpg'
 import adminSpecialistImage24 from '../assets/aisha.png'
+import adminSpecialistImage25 from '../assets/kd.png'
+import adminSpecialistImage26 from '../assets/jannah.png'
 import './member.css'
 
 
@@ -170,7 +172,18 @@ const staffMembers = [
   role:'Admin Specialist',
   image:adminSpecialistImage24,
   bio:'Provides dedicated administrative support through meticulous document management, accurate recordkeeping, and efficient case coordination. Committed to maintaining organized workflows and ensuring the timely completion of administrative tasks.',
-
+},
+{
+  name: 'Kaydee Cadano',
+  role: 'Admin Specialist',
+  image: adminSpecialistImage25,
+  bio: 'Supports the firms daily operations by managing administrative tasks, organizing case files, and coordinating internal communications. Her attention to detail and commitment to efficiency help ensure that records remain accurate, deadlines are met, and the legal team receives reliable support.',
+},
+{
+  name: 'Jannah Bianca Isabel Del Rio',
+  role: 'Admin Specialist',
+  image: adminSpecialistImage26,
+  bio: 'Assists the legal team with document preparation, case information management, and daily administrative activities. With a strong focus on accuracy, organization, and confidentiality, she helps maintain efficient workflows and supports the timely completion of case-related tasks.',
 }
 ]
 
@@ -213,6 +226,6 @@ export default function MemberSection() {
     </section>
   )
 }
-}
+
 
 
